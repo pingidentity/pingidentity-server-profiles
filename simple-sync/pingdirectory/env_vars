@@ -1,0 +1,24 @@
+# .suppress-container-warning
+#
+# NOTICE: Settings in this file will override values set at the
+#         image or orchestraton layers of the container.  Examples
+#         include variables that are specific to this server profile.
+#         Options include:
+#
+# ALWAYS OVERRIDE the value in the container
+#   NAME=VAL
+#
+# SET TO DEFAULT VALUE if not already set
+#   export NAME=${NAME:=myDefaultValue}  # Sets to string of "myDefaultValue"
+#   export NAME=${NAME:-OTHER_VAR}       # Sets ot value of OTHER_VAR variable
+#
+
+# Default admin password for environments that do not supply one (e.g. older
+# orchestrations that predate chart-managed password Secrets). Orchestration
+# env (PING_IDENTITY_PASSWORD) always wins when set. With no value anywhere,
+# the container image itself applies this same 2FederateM0re default.
+#
+# Demo default only - this profile is not suitable for production. Supply
+# PING_IDENTITY_PASSWORD through your orchestration platform or a secrets
+# manager (e.g. Vault) rather than relying on this value.
+export PING_IDENTITY_PASSWORD=${PING_IDENTITY_PASSWORD:=2FederateM0re}
