@@ -42,7 +42,7 @@ objectClass: uidObject
 sn: Brooke
 cn: Raeann Brooke
 uid: user.0
-userPassword: 2FederateM0re
+userPassword: ${PING_IDENTITY_PASSWORD}
 
 dn: uid=user.1,ou=People,ou=source,${USER_BASE_DN}
 objectClass: top
@@ -51,7 +51,7 @@ objectClass: uidObject
 sn: Seawell
 cn: Esko Seawell
 uid: user.1
-userPassword: 2FederateM0re
+userPassword: ${PING_IDENTITY_PASSWORD}
 
 dn: uid=user.2,ou=People,ou=source,${USER_BASE_DN}
 objectClass: top
@@ -60,7 +60,7 @@ objectClass: uidObject
 sn: Tancordo
 cn: Sidonia Tancordo
 uid: user.2
-userPassword: 2FederateM0re
+userPassword: ${PING_IDENTITY_PASSWORD}
 
 dn: uid=user.3,ou=People,ou=source,${USER_BASE_DN}
 objectClass: top
@@ -69,7 +69,7 @@ objectClass: uidObject
 sn: Knio
 cn: Pierre-Marc Knio
 uid: user.3
-userPassword: 2FederateM0re
+userPassword: ${PING_IDENTITY_PASSWORD}
 
 dn: cn=group.0,ou=groups,ou=source,${USER_BASE_DN}
 objectClass: top
