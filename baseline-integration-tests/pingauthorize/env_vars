@@ -12,11 +12,14 @@ export LOCATION=${LOCATION:-Docker}
 # The root user may be provided (Default: cn=directory manager)
 export ROOT_USER_DN=${ROOT_USER_DN:=cn=administrator}
 
-# The path to the root user password file
-# This does not necessarily need to be passed in to the container
-# Default to /usr/local/secret to be passed via docker secrets
-# Retrieve from a vault ideally instead of this
-export ROOT_USER_PASSWORD_FILE=${ROOT_USER_PASSWORD_FILE:=${BASE}/staging/pwd}
+# The path to the root user password file is NOT set here. The container
+# image derives it from PING_IDENTITY_PASSWORD (or generates one) and sets
+# ROOT_USER_PASSWORD_FILE itself. Pinning it here (previously
+# ${BASE}/staging/pwd, a static file containing 2FederateM0re) overrode the
+# image-derived value, so the external-server bind password created by this
+# profile's dsconfig (password<${ROOT_USER_PASSWORD_FILE}) no longer matched
+# the password PingDirectory used for the cn=pingauthorize root DN user -
+# every PingAuthorize-to-PingDirectory bind failed with resultCode=49.
 
 # The Java heap size may be provided
 export MAX_HEAP_SIZE=${MAX_HEAP_SIZE:=1g}
