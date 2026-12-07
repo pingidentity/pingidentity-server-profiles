@@ -466,25 +466,6 @@
       ]
     },
     {
-      "resourceType": "/administrativeAccounts",
-      "operationType": "SAVE",
-      "items": [
-        {
-          "username": "Administrator",
-          "encryptedPassword": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiRW1JY1UxOVdueSIsInZlcnNpb24iOiIxMC4zLjEuMCJ9..YumQKScLChWG7qZ6lMvLbQ.-h9520WsF5vDpA4ratPOwxF3omZ7ciwKYKV65yHW7myqxT0AE9Zr8oV-i5jhE23Au1wl32UtbNHHQrvly5UHpQ.m71MJEUNCi7eHZkCkxK2wQ",
-          "description": "Initial administrator user.",
-          "auditor": false,
-          "active": true,
-          "roles": [
-            "EXPRESSION_ADMINISTRATOR",
-            "ADMINISTRATOR",
-            "CRYPTO_ADMINISTRATOR",
-            "USER_ADMINISTRATOR"
-          ]
-        }
-      ]
-    },
-    {
       "resourceType": "/certificates/revocation/settings",
       "operationType": "SAVE",
       "items": [
@@ -1409,7 +1390,7 @@
           },
           "clientAuth": {
             "type": "SECRET",
-            "encryptedSecret": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiRW1JY1UxOVdueSIsInZlcnNpb24iOiIxMC4zLjEuMCJ9..pBOt6gwojOJ5ndF4z1woHw.ge68DHSqzAi_ZKUFk-2Sk0BtIFn8s9qNpAmi3WlR56WIB-k7l1ZgNWVZvBiH92q23V7uljcztPM60eTP5Ee5xTQ_xt-h8c72bBa8r1jIKwo.41uuqQCB-rq8hJvudb7Xpg"
+            "secret": "${PING_IDENTITY_PASSWORD}"
           },
           "deviceFlowSettingType": "SERVER_DEFAULT",
           "requireProofKeyForCodeExchange": false,
@@ -1452,8 +1433,7 @@
             "pairwiseIdentifierUserType": false
           },
           "clientAuth": {
-            "type": "NONE",
-            "encryptedSecret": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiRW1JY1UxOVdueSIsInZlcnNpb24iOiIxMC4zLjEuMCJ9..3zs9CFW92bHkONgrpMm35w.B4y8aAvjyWlrISE-tqTT3f6nLQChgTSRAOAk7DSWsIFc5fsKeL4CHVzSjCuKUYEsgv37VBrbbzcWK7Vq43zpaeoW5v1dCUxOKRUvfr3T1P0.6OeMx8ohUneszzt1-5uFew"
+            "type": "NONE"
           },
           "deviceFlowSettingType": "SERVER_DEFAULT",
           "requireProofKeyForCodeExchange": false,
@@ -1496,7 +1476,7 @@
           },
           "clientAuth": {
             "type": "SECRET",
-            "encryptedSecret": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiRW1JY1UxOVdueSIsInZlcnNpb24iOiIxMC4zLjEuMCJ9..1pE0C1KRg9BxTcYZWBgAYg.TJt9TZs8UmQtdNsigmmk2tQArC799rrQ7WywuSN1ixOQYViZWefkK4iBNFUtV-LyS5PBE6Rb0MkGBUlyyfTWc5ujDXSzmwNVAbJhjr52O-Y.d35If7khNw3IWaQxSgeNYQ"
+            "secret": "${PING_IDENTITY_PASSWORD}"
           },
           "deviceFlowSettingType": "SERVER_DEFAULT",
           "requireProofKeyForCodeExchange": false,

@@ -265,7 +265,7 @@
     "pingFederateAdmin": {
       "adminUsername": "administrator",
       "adminPassword": {
-        "encryptedValue": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoieUdmMElxTG03MmhJQTF1UCJ9..kbnvq7QukuAay7FUU9OXew.HNLZBn_PSl_LqjjwVs-x1w.ZQ78v7vHlZoaIlpCzsmFtQ"
+        "value": "${PING_IDENTITY_PASSWORD}"
       },
       "skipHostnameVerification": false,
       "expectedHostname": null,
@@ -281,7 +281,7 @@
       "clientCredentials": {
         "clientId": "PingAccess",
         "clientSecret": {
-          "encryptedValue": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoieUdmMElxTG03MmhJQTF1UCJ9..Ebj7k2nP_vD1nN4DStbQVA.wh_7Dbg6kzwD6mKcfpbYjQ.RbS5VI1tDdJ8iA30yTQRSg"
+          "value": "${PING_IDENTITY_PASSWORD}"
         },
         "keyPairId": 0,
         "credentialsType": "SECRET"
@@ -295,7 +295,7 @@
       "name": "PingFederate",
       "clientId": "PingAccess",
       "clientSecret": {
-        "encryptedValue": "OBF:JWE:eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoieUdmMElxTG03MmhJQTF1UCJ9..Ebj7k2nP_vD1nN4DStbQVA.wh_7Dbg6kzwD6mKcfpbYjQ.RbS5VI1tDdJ8iA30yTQRSg"
+        "value": "${PING_IDENTITY_PASSWORD}"
       }
     },
     "pingFederateRuntime": {

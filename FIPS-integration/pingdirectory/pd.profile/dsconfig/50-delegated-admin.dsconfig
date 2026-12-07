@@ -107,7 +107,7 @@ dsconfig create-access-token-validator   \
     --set "subject-claim-name:Username" \
     --set "authorization-server:pingfederate" \
     --set "client-id:pingdirectory" \
-    --set "client-secret:2FederateM0re"
+    --set "client-secret:${PING_IDENTITY_PASSWORD}"
 
 #
 # Complete the configuration of the Delegated Admin API.
