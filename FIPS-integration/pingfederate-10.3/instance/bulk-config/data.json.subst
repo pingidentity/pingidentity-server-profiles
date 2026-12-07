@@ -332,7 +332,7 @@
           "ldapType": "PING_DIRECTORY",
           "bindAnonymously": false,
           "userDN": "cn=pingfederate",
-          "encryptedPassword": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiRW1JY1UxOVdueSIsInZlcnNpb24iOiIxMC4zLjEuMCJ9..3BjkePCftqmgGFBmClafOg.XuDl2ErPdFdxQf-5mqPKTu2EyIwU5lYojgsL0Prnil8.VDcTVkrUstqloOquKGepdg",
+          "password": "${PING_IDENTITY_PASSWORD}",
           "useSsl": true,
           "useDnsSrvRecords": false,
           "name": "pingdirectory",
