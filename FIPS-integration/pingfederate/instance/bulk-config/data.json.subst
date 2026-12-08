@@ -466,6 +466,25 @@
       ]
     },
     {
+      "resourceType": "/administrativeAccounts",
+      "operationType": "SAVE",
+      "items": [
+        {
+          "username": "Administrator",
+          "password": "${PING_IDENTITY_PASSWORD}",
+          "description": "Initial administrator user.",
+          "auditor": false,
+          "active": true,
+          "roles": [
+            "EXPRESSION_ADMINISTRATOR",
+            "ADMINISTRATOR",
+            "CRYPTO_ADMINISTRATOR",
+            "USER_ADMINISTRATOR"
+          ]
+        }
+      ]
+    },
+    {
       "resourceType": "/certificates/revocation/settings",
       "operationType": "SAVE",
       "items": [
